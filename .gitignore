@@ -221,3 +221,20 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Secrets
+.env
+*.p8
+*.pem
+kaggle.json
+
+# Data
+data/
+out/
+*.csv
+*.parquet
+
+# Terraform
+.terraform/
+*.tfstate*
+*.tfvars
